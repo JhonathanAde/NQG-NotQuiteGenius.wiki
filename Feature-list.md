@@ -6,3 +6,4 @@ Feature list:
 - Annotations --> Needs lyrics to be displayed first!
 > - Creating lyrics
 - Simple search
+> - Searh by song title or band name
