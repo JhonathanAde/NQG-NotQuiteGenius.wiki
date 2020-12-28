@@ -16,11 +16,14 @@ Feature list:
 > > - Upload (Admin only)
 > > - Remove (Admin only)
 - Annotations
-> - All logged in users can annotate
-> - User can highlight lyrics and save an annotation that will be associated with the highlighted line
-> - User can edit annotation, content and which lyric it is associated with
-> - Creating lyrics
-- Search
+> - View (any site visitor)
+> - Create (Standard or Admin)
+> > - User can highlight lyrics and save an annotation that will be associated with the highlighted line
+> - Edit (Standard or Admin)
+> > - Lyric text association
+> > - Annotation text
+> - Delete (Standard or Admin)
+- Search (any site vistor)
 > - Song titles
 > - Band name
 > - Lyrics
