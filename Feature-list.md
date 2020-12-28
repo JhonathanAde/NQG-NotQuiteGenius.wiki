@@ -23,7 +23,7 @@ Feature list:
 > > - Lyric text association
 > > - Annotation text
 > - Delete (Standard or Admin)
-- Search (any site vistor)
+- Search (any site visitor)
 > - Song titles
 > - Band name
 > - Lyrics
