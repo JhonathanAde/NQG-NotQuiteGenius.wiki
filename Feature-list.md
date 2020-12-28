@@ -15,6 +15,7 @@ Feature list:
 > - Audio File
 > > - Upload (Admin only)
 > > - Remove (Admin only)
+> > - Play (any site visitor)
 - Annotations
 > - View (any site visitor)
 > - Create (Standard or Admin)
