@@ -1,4 +1,6 @@
 Feature list:
 - Tracks
-- Annotations
-- UPVOTE
+> - Uploading audio files
+- Annotations --> Needs lyrics to be displayed first!
+> - Creating lyrics
+- Simple search
