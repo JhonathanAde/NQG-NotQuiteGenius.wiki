@@ -1,6 +1,6 @@
-# Project Title
+# Not Quite Genius (NQP)
 
-Not Quite Genius (NQP) is a one stop source for lyrics to your favorite songs.  
+Not Quite Genius is a one stop source for lyrics to your favorite songs.  
 
 ## Getting Started
 
