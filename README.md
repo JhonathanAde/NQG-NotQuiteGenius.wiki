@@ -37,8 +37,10 @@ $ npm install
 3. Submit Pull Request with description of changes
 
 ## Authors
-
-* **Andrew Choi** 
+* **Maximos Salzman ** - https://github.com/Maximos-S
+* **Scott Smith** - https://github.com/scottgit
+* **Jhonathan Ade** - https://github.com/JhonathanAde
+* **Andrew Choi** - https://github.com/achoi1225
 
 ## Acknowledgments
 
