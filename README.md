@@ -2,6 +2,7 @@
 
 Not Quite Genius is a one stop source for lyrics to your favorite songs.  
 
+
 ## Getting Started
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. 
@@ -10,7 +11,8 @@ These instructions will get you a copy of the project up and running on your loc
 
 In order to run this application locally for testing purposes, Git, node.js (which comes with npm), and a database system (ie. Postgresql) is required. 
 
-## How To Use
+
+## Installing
 
 ```
 # Clone this repository
@@ -20,8 +22,6 @@ $ git clone https://github.com/JhonathanAde/NQG-NotQuiteGenius.git
 2. Create .env file at the root of this project, add environment variables provided in .env.example to .env file 
 3. Set your database password as SECRET_KEY in .env file.
 
-### Installing
-
 ```
 # Go into the repository, install backend dependencies at the root
 $ pip install
@@ -29,6 +29,7 @@ $ pip install
 # Go into react-app directory, install frontend dependencies 
 $ npm install
 ```
+
 ### Running Application
 
 ```
@@ -40,11 +41,13 @@ $ pipenv run flask run
 ```
 Application should open up in your browser from localhost:3000
 
+
 ## Built With
 
 * React - front-end
 * Python (Flask SqlAlchemy, Alembic) = back-end
 * Postgresql = database
+
 
 ## Contributing
 
@@ -53,11 +56,13 @@ Application should open up in your browser from localhost:3000
 2. Make changes 
 3. Submit Pull Request with description of changes
 
+
 ## Authors
 * **Maximos Salzman** - https://github.com/Maximos-S
 * **Scott Smith** - https://github.com/scottgit
 * **Jhonathan Ade** - https://github.com/JhonathanAde
 * **Andrew Choi** - https://github.com/achoi1225
+
 
 ## Acknowledgments
 
