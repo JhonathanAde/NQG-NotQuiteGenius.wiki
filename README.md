@@ -26,8 +26,15 @@ $ git clone https://github.com/JhonathanAde/NQG-NotQuiteGenius.git
 # Go into the repository, install backend dependencies at the root
 $ pip install
 
+# Migrate database tables and seed data.  Make sure you are at the root of the project (backend).
+$ pipenv shell
+$ flask db migrate
+$ flask db upgrade
+$ flask seed all
+
 # Go into react-app directory, install frontend dependencies 
 $ npm install
+
 ```
 
 ### Running Application
@@ -37,7 +44,11 @@ $ npm install
 $ npm start
 
 # Go to root directory and run Flask
-$ pipenv run flask run
+# Use the command below if you are not already in the pipenv shell (virtual environment)
+$ pipenv run flask run 
+
+# Use the command line below if you are already in the virtual environment
+$ flask run
 ```
 Application should open up in your browser from localhost:3000
 
