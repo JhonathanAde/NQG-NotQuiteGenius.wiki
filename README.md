@@ -20,7 +20,7 @@ $ git clone https://github.com/JhonathanAde/NQG-NotQuiteGenius.git
 ```
 1. Create a database named nqg_app and an owner named nqg with a password
 2. Create .env file at the root of this project, add environment variables provided in .env.example to .env file 
-3. Set your database password as SECRET_KEY in .env file.
+3. Initialize your database password to the SECRET_KEY variable in your .env file.
 
 ```
 # Go into the repository, install backend dependencies at the root
