@@ -57,8 +57,8 @@ Application should open up in your browser from localhost:3000
 ## Built With
 
 * React - front-end
-* Python (Flask SqlAlchemy, Alembic) = back-end
-* Postgresql = database
+* Python (Flask SqlAlchemy, Alembic) - back-end
+* Postgresql - database
 
 
 ## Contributing
