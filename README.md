@@ -44,10 +44,11 @@ $ npm install
 $ npm start
 
 # Go to root directory and run Flask
-# Use the command below if you are not already in the pipenv shell (virtual environment)
+
+# (Use the command below if you are not already in the pipenv shell (virtual environment))
 $ pipenv run flask run 
 
-# Use the command line below if you are already in the virtual environment
+# (Use the command below if you are not already in the pipenv shell (virtual environment))
 $ flask run
 ```
 Application should open up in your browser from localhost:3000
